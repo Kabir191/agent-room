@@ -1,5 +1,5 @@
 {
-  "buildCommand": "npm run build",
+  "buildCommand": "npm run build -w @agent-room/shared && npm run build -w @agent-room/upstash-client && npm run build",
   "outputDirectory": "apps/web/dist",
   "framework": null,
   "rewrites": [
